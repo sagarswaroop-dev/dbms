@@ -1,3 +1,4 @@
+
 # Inventory Management System
 
 A full-stack, responsive Inventory Management System built from the NIST University CSE-202 (Database Management Systems) specification, featuring atomic stock transactions, foreign-key supplier integrity, and database-level trigger-driven reorder alerts.
@@ -140,3 +141,6 @@ This repository includes [`.gitignore`](.gitignore), [`.dockerignore`](.dockerig
    - **Railway / Fly.io / Cloud Run**: Point the platform at the root [`Dockerfile`](Dockerfile), which builds `frontend/dist` and serves the app on `0.0.0.0:$PORT`.
    - **Persistent Data**: Attach a persistent volume and point `SQLITE_DB_PATH` to the mounted path (e.g. `/app/data/inventory.db`), or set `DB_ENGINE=oracle` with your Oracle DSN credentials.
 
+=======
+# dbms
+>>>>>>> 65162c6c3c8eeb42f435f894f7ab8678665f416e
