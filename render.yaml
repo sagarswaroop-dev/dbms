@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: inventory-management-system
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DB_ENGINE
+        value: sqlite
+      - key: SQLITE_DB_PATH
+        value: /app/data/inventory.db
+      - key: SEED_DEMO_DATA
+        value: "true"
